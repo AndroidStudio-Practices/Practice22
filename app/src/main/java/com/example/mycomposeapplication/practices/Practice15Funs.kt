@@ -15,6 +15,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.example.mycomposeapplication.Practice16Content
 import com.example.mycomposeapplication.common.CreateBackground
 import com.example.mycomposeapplication.common.CreateNextButton
 import com.example.mycomposeapplication.common.CreatePracticeNameText
