@@ -23,6 +23,7 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import com.example.mycomposeapplication.Practice16Content
 import com.example.mycomposeapplication.common.CreateBackground
 import com.example.mycomposeapplication.common.CreateNextButton
 import com.example.mycomposeapplication.common.CreatePracticeNameText
@@ -49,13 +50,12 @@ fun Practice14Content() {
                 ArrangeButtons2()
 
                 ArrangeTexts1()
-                ArrangeTexts2()
         }
 
 
     }
 
-    CreateNextButton({ Practice15Content() }, "Practice 15")
+    CreateNextButton({ Practice16Content() }, "Practice 16")
 }
 
 @Composable
@@ -167,6 +167,7 @@ fun BoxScope.ArrangeTexts2(){
 
 @Composable
 private fun BoxScope.CreateButton(text: String, alignment: Alignment, paddingValue: Dp = 0.dp) {
+    val button =
     Button(
         onClick = { /* action */ },
         modifier = Modifier
@@ -181,10 +182,10 @@ private fun BoxScope.CreateButton(text: String, alignment: Alignment, paddingVal
     }
 }
 
-@Preview(showBackground = true)
+@Preview(showBackground = false)
 @Composable
 fun Practice14Preview(){
     MyComposeApplicationTheme {
-        Practice14Content()
+        text
     }
 }

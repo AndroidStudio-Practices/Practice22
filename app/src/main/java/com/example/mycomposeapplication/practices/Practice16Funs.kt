@@ -20,6 +20,7 @@ import com.example.mycomposeapplication.common.CreateBackground
 import com.example.mycomposeapplication.common.CreateNextButton
 import com.example.mycomposeapplication.common.CreatePracticeNameText
 import com.example.mycomposeapplication.common.CreateTaskWorkspace
+import com.example.mycomposeapplication.practices.Practice13Content
 import com.example.mycomposeapplication.practices.Practice17Content
 import com.example.mycomposeapplication.ui.theme.MyComposeApplicationTheme
 
@@ -88,7 +89,7 @@ fun Practice16Content() {
             StyledElements()
         }
     }
-    CreateNextButton({ Practice17Content() }, "Practice 17")
+    CreateNextButton({ Practice13Content() }, "Practice 13")
 
 }
 
